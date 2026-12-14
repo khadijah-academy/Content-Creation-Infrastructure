@@ -1,0 +1,21 @@
+# أسرار ومفاتيح — لا تُرفع أبدًا
+.env
+.env.*
+*.key
+*.pem
+secrets*
+tokens*
+
+# مخرجات وملفات كبيرة
+output/
+*.mp4
+*.wav
+*.mp3
+*.m4a
+models/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.DS_Store
